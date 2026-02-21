@@ -4,7 +4,8 @@
 
 SwapShield is a unified full-stack React & Node.js application that empowers users with intelligent routing data. By comparing Classic AMM execution against zero-gas UniswapX intents in real-time, it guarantees the best price execution while protecting against MEV front-running and failed transactions.
 
-![SwapShield UI](docs/demo.png) *(Note: Add a screenshot of your app here)*
+<img width="1589" height="1529" alt="screencapture-localhost-5173-2026-02-21-18_43_59" src="https://github.com/user-attachments/assets/d2cade52-f001-4e7e-99b2-f02126f1d5e5" />
+
 
 ## ✨ Key Features
 
